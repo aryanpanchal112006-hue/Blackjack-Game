@@ -32,11 +32,11 @@ function renderGame() {
     }
     sumEl.textContent = "Sum: " + sum;
     if (sum < 21) {
-        resultEl.textContent = "Want to play more? Pick a new card!";
+        resultEl.textContent = "Do you want to pick a new Card?";
     } else if (sum === 21) {
-        resultEl.textContent = "Whoo! you won, It's a Blackjack";
+        resultEl.textContent = "You've got a Blackjack!";
     } else {
-        resultEl.textContent = "You Lose , Start a New Game!";
+        resultEl.textContent = "You're out of the game!";
     }
 }
 
